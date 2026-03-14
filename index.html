@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modular Matrix Inverse Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Modular Matrix Inverse Calculator</h1>
+      <p class="subtitle">
+        Compute the inverse of a square matrix in modular arithmetic.
+        This is useful for Hill cipher encryption and linear algebra with modulus arithmetic. 
+        This app was made by Pronob Kumar for Linear Algebra class of Dr. Barry Peratt.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>What this app does</h2>
+      <p>
+        This app finds the inverse of a square matrix modulo <strong>m</strong>.
+        Instead of decimals, all arithmetic is done using modular arithmetic.
+      </p>
+      <p>
+        A matrix is invertible modulo <strong>m</strong> only if its determinant has a modular inverse,
+        which means:
+      </p>
+      <div class="formula">
+        gcd(det(A), m) = 1
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Input</h2>
+
+      <div class="controls">
+        <div class="input-group">
+          <label for="n">Matrix size</label>
+          <input id="n" type="number" min="1" max="8" value="2" />
+        </div>
+
+        <div class="input-group">
+          <label for="m">Modulus</label>
+          <input id="m" type="number" min="2" value="31" />
+        </div>
+      </div>
+
+      <div class="button-row">
+        <button id="build">Build Matrix</button>
+        <button id="example">Load Example</button>
+        <button id="invert" class="primary">Compute Inverse</button>
+      </div>
+
+      <div id="matrix" class="matrix-area"></div>
+    </section>
+
+    <section class="card">
+      <h2>Step-by-step explanation</h2>
+      <div id="steps" class="steps-box">
+        The explanation will appear here after you compute the inverse.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Final answer</h2>
+      <div id="output" class="output-box">
+        Your inverse matrix will appear here.
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
